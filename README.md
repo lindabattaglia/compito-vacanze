@@ -4,5 +4,5 @@ Questo repository è stato creato per svolgere i compiti delle vacanze.
 
 File caricati:
 
-- testo.txt: contiene un testo introduttivo sul progetto e sulle attività svolte.
+- testo.txt: contiene un testo introduttivo.
 - pagina.html: contiene una semplice pagina web realizzata in HTML, con un titolo, un paragrafo e un'immagine.
